@@ -1,4 +1,4 @@
-package array_list_practice.practice;
+package array_list_practice.practice.my_array_list;
 
 import java.util.*;
 import java.util.function.Consumer;

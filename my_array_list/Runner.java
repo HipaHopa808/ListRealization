@@ -1,7 +1,5 @@
-package array_list_practice.practice;
+package array_list_practice.practice.my_array_list;
 
-import java.sql.SQLIntegrityConstraintViolationException;
-import java.util.ArrayList;
 import java.util.List;
 
 public class Runner {

@@ -1,43 +1,44 @@
 package array_list_practice.practice;
 
-import java.sql.SQLIntegrityConstraintViolationException;
-import java.util.ArrayList;
+import array_list_practice.practice.chained_list.ChainedList;
+import array_list_practice.practice.my_array_list.ListInfo;
+
+import java.util.LinkedList;
 import java.util.List;
 
 public class Runner {
     public static void main(String[] args) {
-        List<Integer> list = new MyArrayList<>();
-        ListInfo.printListInfo(list);
+        ChainedList<Double> chainedList = new ChainedList<>();
+//        chainedList.remove(0);
 
-        //Добавление элементов (Create)
-        for (int i = 1; i <= 100; i++) {
-            list.add(i);
+        System.out.println(chainedList.getSize());
+        System.out.println(chainedList);
+        chainedList.add(1.0);
+
+        System.out.println(chainedList.getSize());
+        System.out.println(chainedList);
+
+        for (double i = 1; i <= 1000; i++) {
+            chainedList.add(i);
         }
 
-        ListInfo.printListInfo(list);
 
-        //Чтение элементов (Read)
-        for (int i = 0; i < list.size(); i++) {
-            System.out.println(list.get(i));
-        }
-        System.out.println(list.indexOf(100));
+        System.out.println(chainedList.getSize());
+        System.out.println(chainedList);
+        chainedList.add(1001,12.0);
+        chainedList.remove(0);
+        chainedList.add(23.0);
+        chainedList.remove(22);
+        System.out.println(chainedList.indexOf(23.0));
+        System.out.println(chainedList);
+        System.out.println(chainedList.get(101));
+        System.out.println(chainedList.indexOf(101.0));
+        chainedList.set(9,11111.0);
+        chainedList.add(2, 777.0);
+        System.out.println(chainedList);
+        System.out.println(chainedList.get(0));
 
-        ListInfo.printListInfo(list);
 
-        //Обновление элементов (Update)
-        list.set(17,100);
-
-        ListInfo.printListInfo(list);
-
-        //Удаление элементов (Delete)
-        for (int i = 0; i < list.size(); i++) {
-            if(i % 2 == 0) {
-                list.remove(i);
-            }
-        }
-        ListInfo.printListInfo(list);
 
     }
-
-
 }
